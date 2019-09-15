@@ -9,7 +9,7 @@ Setup dependancies
 
 Building
 - `git clone https://github.com/jil8885/commandergenius && cd commandergenius`
-- `git submodule update --init --recursive --force`
+- `git submodule update --init --recursive --force`project/jni/application/openttd-jgrpp/src
 - `keytool -genkey -v -keystore ~/.android/debug.keystore -alias androiddebugkey -keyalg RSA -keysize 2048 -validity 36500`
 - `./changeAppsetting.sh -a`
 - `./build.sh` 
